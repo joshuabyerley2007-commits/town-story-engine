@@ -1,0 +1,246 @@
+{
+  "cast": {
+    "billy": "red",
+    "mia": "mia"
+  },
+  "beats": [
+    {
+      "text": "In this world, everyone gets a random jump height.",
+      "set": "school_front",
+      "place": {
+        "billy": [
+          -3,
+          0.5,
+          0
+        ],
+        "mia": [
+          3,
+          0.5,
+          0
+        ]
+      },
+      "life": [
+        0,
+        0
+      ],
+      "do": [
+        {
+          "who": "mia",
+          "do": "jump",
+          "at": "w7",
+          "height": 4
+        },
+        {
+          "who": "billy",
+          "do": "shock",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    },
+    {
+      "text": "Mia got four metres.",
+      "set": "school_front",
+      "place": {
+        "billy": [
+          -3,
+          0.5,
+          0
+        ],
+        "mia": [
+          3,
+          0.5,
+          0
+        ]
+      },
+      "life": [
+        0,
+        0
+      ],
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "at": "w2",
+          "face": "smug"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "billy",
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    },
+    {
+      "text": "Billy claimed he got one centimetre.",
+      "set": "school_front",
+      "place": {
+        "billy": [
+          -3,
+          0.5,
+          0
+        ],
+        "mia": [
+          3,
+          0.5,
+          0
+        ]
+      },
+      "life": [
+        0,
+        0
+      ],
+      "do": [
+        {
+          "who": "billy",
+          "do": "jump",
+          "at": "w4",
+          "height": 0.05
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "at": "w5",
+          "face": "confused"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "billy",
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    },
+    {
+      "text": "Then he jumped for real.",
+      "set": "school_front",
+      "place": {
+        "billy": [
+          -3,
+          0.5,
+          0
+        ],
+        "mia": [
+          3,
+          0.5,
+          0
+        ]
+      },
+      "life": [
+        0,
+        0
+      ],
+      "do": [
+        {
+          "who": "billy",
+          "do": "jump",
+          "height": 32,
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "shock",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "billy",
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    },
+    {
+      "text": "Three days later, Mia was still waiting.",
+      "set": "school_front",
+      "place": {
+        "mia": [
+          0,
+          0,
+          0
+        ]
+      },
+      "life": [
+        0,
+        0
+      ],
+      "do": [
+        {
+          "who": "mia",
+          "do": "look",
+          "turn": 25,
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    },
+    {
+      "text": "And then it started raining Billy.",
+      "set": "school_front",
+      "place": {
+        "billy": [
+          -3,
+          0.5,
+          0
+        ],
+        "mia": [
+          3,
+          0.5,
+          0
+        ]
+      },
+      "life": [
+        0,
+        0
+      ],
+      "do": [
+        {
+          "who": "billy",
+          "do": "drop",
+          "height": 30,
+          "at": "w5"
+        },
+        {
+          "who": "mia",
+          "do": "shock",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 0
+        }
+      ]
+    }
+  ]
+}
